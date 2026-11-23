@@ -2,3 +2,5 @@
 # in November 2026; anyone with the old link lands on the home page instead.
 /coloring-pages-f7k2q9/*  /  301
 /coloring-pages-f7k2q9    /  301
+/posts/*  /field-notes/:splat  301
+/posts    /field-notes/          301

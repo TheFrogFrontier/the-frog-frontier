@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /check-your-inbox/
+
+Sitemap: https://thefrogfrontier.com/sitemap.xml

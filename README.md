@@ -8,11 +8,13 @@ the-frog-frontier/
 ├── public/                      everything Cloudflare serves
 │   ├── index.html               the home page
 │   ├── site.css                 the whole design: brand tokens, components, layout
+│   ├── field-notes/             Field Notes: a list page plus one folder per note
 │   ├── check-your-inbox/        page shown right after someone signs up
 │   ├── assets/                  frog, leaves, grain texture, icons, social image
 │   ├── fonts/                   Fredoka, Sriracha, Neucha (+ their licenses)
+│   ├── sitemap.xml, robots.txt  help search engines and AI tools find every page
 │   ├── _headers                 caching and search-engine rules, read by Cloudflare
-│   └── _redirects               sends the old coloring-pages link to the home page
+│   └── _redirects               old addresses (coloring pages, /posts/) forwarded to new ones
 ├── tools/                       never published
 │   ├── brand-kit/               the November 2026 brand kit, kept as the reference
 │   └── build-single-file.py     regenerates index-standalone.html
@@ -44,7 +46,8 @@ a risograph print look in four inks on cream paper.
 
 Each printable card shows its Etsy listing photo, saved square in `public/assets/`
 as `printable-handbook.webp`, `-log`, `-labels`, `-kit` and `-bundle` (800 px). The
-ornament card uses `ornaments-trio.webp`. Larger copies are in `tools/`. To change a
+ornament card uses `ornaments-trio.webp`. The gift guide's picks from other shops use small
+illustrations, `pick-*.webp`, as stand-ins until there are real photos to swap in. Larger copies are in `tools/`. To change a
 picture, replace the file under a new name and update the `<img>` in `index.html`,
 because images are cached for a week.
 
@@ -80,6 +83,24 @@ set "after subscribing" to `https://thefrogfrontier.com/check-your-inbox/` and
 
 **Email address.** `hello@thefrogfrontier.com` appears three times in
 `index.html`; replace it if that isn't a real inbox.
+
+## Field Notes
+
+Field Notes are the site's articles: gift guides, care guides and the like. Each
+note is its own folder with an `index.html`, so its address is
+`thefrogfrontier.com/field-notes/<folder-name>/`. The first is
+`field-notes/gifts-for-frog-lovers/`.
+
+To add a note:
+
+1. Copy the `gifts-for-frog-lovers` folder, rename it (lowercase, hyphens), and
+   rewrite the text inside. Keep the shape: each heading is a question people
+   search for, and the first sentence under it answers it directly.
+2. Update the block of `application/ld+json` near the top to match: the headline,
+   description, dates and address, and the questions and answers in the FAQ part.
+   Search engines and AI answer tools read this, so it must say the same as the page.
+3. Add the note to the top of the list in `field-notes/index.html`.
+4. Add its address to `sitemap.xml`.
 
 ## The standalone copy
 

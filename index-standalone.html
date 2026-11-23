@@ -150,7 +150,7 @@ strong{font-weight:600;}
 .nav a{font:500 16px/1 var(--font-display);text-decoration:none;padding-block:6px;border-bottom:3px solid transparent;}
 .nav a:hover{border-bottom-color:var(--pink);}
 @media (max-width:820px){.nav .hide-md{display:none;}}
-@media (max-width:440px){.nav .hide-sm{display:none;}}
+@media (max-width:540px){.nav .hide-sm{display:none;}}
 @media (max-width:360px){.nav .hide-xs{display:none;}}
 @media (max-width:420px){.mark span.mark__name{font-size:15px;}.nav{gap:10px;}.nav a{font-size:14px;}.mark__logo{width:40px;height:40px;}}
 
@@ -293,6 +293,40 @@ strong{font-weight:600;}
 .steps li{counter-increment:s;position:relative;padding:4px 0 var(--space-4) 52px;}
 .steps li::before{content:counter(s);position:absolute;left:0;top:0;display:grid;place-items:center;width:36px;height:36px;
   border:2px solid var(--ink);border-radius:50%;background:var(--yellow);font:700 17px/1 var(--font-display);}
+
+/* ---------------------------------------------------------------- posts */
+.post__crumbs{margin:0 0 var(--space-4);font:600 14px/1 var(--font-display);}
+.post__meta{margin-top:var(--space-4);font:500 14px/1.4 var(--font-display);opacity:.85;}
+.post .wrap>*{max-width:720px;}
+.post h2{margin:var(--space-12) 0 var(--space-4);color:var(--teal);font:700 clamp(24px,3.4vw,30px)/1.15 var(--font-display);text-wrap:balance;scroll-margin-top:96px;}
+.post h3{margin:var(--space-6) 0 var(--space-2);font:600 19px/1.3 var(--font-display);color:var(--ink);}
+.post__answer{font-weight:500;}
+.post__toc{margin-top:var(--space-6);padding:var(--space-4) var(--space-6);border:2px solid var(--ink);border-radius:var(--radius-sm);background:var(--paper-deep);}
+.post__toc ol{margin:0;padding-left:20px;font:500 16px/1.8 var(--font-display);}
+.pick{display:grid;grid-template-columns:168px 1fr;gap:var(--space-6);align-items:start;margin-top:var(--space-8);}
+.pick--plain{grid-template-columns:1fr;padding-left:var(--space-4);border-left:4px solid var(--yellow);}
+.pick img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--ink);border-radius:var(--radius-sm);box-shadow:var(--offset-yellow);}
+.pick .pick__name{margin-top:0;}
+.pick__price{display:inline-block;margin-left:6px;padding:2px 10px;border:2px solid var(--ink);border-radius:var(--radius-pill);font:600 14px/1.3 var(--font-display);vertical-align:2px;white-space:nowrap;}
+.pick__cta{margin:var(--space-2) 0 0;}
+.post__faq h3{margin-top:var(--space-6);}
+.post__signup{margin-top:var(--space-12);}
+@media (max-width:560px){.pick{grid-template-columns:1fr;gap:var(--space-4);}.pick img{max-width:260px;}}
+.postlist{list-style:none;margin:var(--space-8) 0 0;padding:0;display:grid;gap:var(--space-6);max-width:760px;}
+.postlist__item{display:grid;grid-template-columns:220px 1fr;gap:var(--space-6);align-items:center;padding:var(--space-4);
+  border:2px solid var(--ink);border-radius:var(--radius-sm);background:var(--paper-deep);color:var(--ink);text-decoration:none;box-shadow:var(--offset-pink);}
+.postlist__item:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--pink);}
+.postlist__item img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius-sm);}
+.postlist__item time{display:block;font:500 13px/1.4 var(--font-display);opacity:.85;}
+.postlist__item strong{display:block;margin:4px 0 6px;color:var(--teal);font:700 22px/1.2 var(--font-display);}
+.postlist__item span span{display:block;font-size:16px;line-height:24px;}
+@media (max-width:560px){.postlist__item{grid-template-columns:1fr;}}
+.pick--wide{grid-template-columns:1fr;}
+.pick--wide img{max-width:520px;aspect-ratio:16/9;}
+.post__disclosure{margin-top:var(--space-6);}
+.post__disclosure p{margin:0;max-width:none;}
+.pick img.pick__thumb{aspect-ratio:16/9;}
+.pick>div:only-child{grid-column:1/-1;}
 </style>
 </head>
 <body>
@@ -312,6 +346,7 @@ strong{font-weight:600;}
       <a href="#printables">Printables</a>
       <a href="#files" class="hide-sm">3D files</a>
       <a href="#videos" class="hide-xs">Videos</a>
+      <a href="/field-notes/" class="hide-sm">Field Notes</a>
       <a href="#about" class="hide-md">About</a>
     </nav>
   </div>
@@ -363,6 +398,8 @@ strong{font-weight:600;}
           Maryland, a few at a time. No two come out exactly alike.</p>
         <p>They ship within a week of your order, within the US only. For delivery before
           Christmas, order by December 8.</p>
+        <p>Shopping for a frog person? <a href="/field-notes/gifts-for-frog-lovers/">Read the gift
+          guide</a>.</p>
         <p class="fineprint">These are decorations, not toys. They&rsquo;re small enough to
           swallow, so keep them away from young children and pets.</p>
       </div>
@@ -865,6 +902,7 @@ strong{font-weight:600;}
         <a href="https://www.youtube.com/@TheFrogFrontier" data-link>YouTube</a>
         <a href="https://x.com/TheFrogFrontier" data-link>X</a>
         <a href="https://www.etsy.com/shop/TheFrogFrontier" data-link>Etsy</a></p>
+      <p><a href="/field-notes/">Field Notes</a> &middot; <a href="/field-notes/gifts-for-frog-lovers/">Gift guide</a></p>
     </div>
     <div>
       <p>&copy; <span id="yr">2026</span> The Frog Frontier. Artwork and text are original.<br>
