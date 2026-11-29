@@ -88,8 +88,10 @@ set "after subscribing" to `https://thefrogfrontier.com/check-your-inbox/` and
 
 Field Notes are the site's articles: gift guides, care guides and the like. Each
 note is its own folder with an `index.html`, so its address is
-`thefrogfrontier.com/field-notes/<folder-name>/`. So far there are two:
-`field-notes/gifts-for-frog-lovers/` and `field-notes/before-getting-a-dumpy-tree-frog/`.
+`thefrogfrontier.com/field-notes/<folder-name>/`. So far there are three:
+`field-notes/gifts-for-frog-lovers/`, `field-notes/before-getting-a-dumpy-tree-frog/` and
+`field-notes/25-dumpy-tree-frog-facts/`. The last is a Christmas countdown: each fact shows from its
+date in December 2026 onward, and all 25 stay open after Christmas.
 
 To add a note:
 
