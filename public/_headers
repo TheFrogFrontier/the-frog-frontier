@@ -1,6 +1,8 @@
 # Cloudflare Pages reads this file. Images and fonts get a week of browser
 # caching. The pages and site.css are always revalidated, so text, price and
-# design edits show up immediately.
+# design edits show up immediately. Each page also links the stylesheet as
+# site.css?v=NUMBER; raise that number after a design change to push it past
+# any browser still holding an old copy.
 # If you replace an image, visitors may see the old one for up to a week.
 # Rename the file (frog-teal-2.webp) to push it through straight away.
 
@@ -9,6 +11,9 @@
 
 /fonts/*
   Cache-Control: public, max-age=604800
+
+/site.css
+  Cache-Control: no-cache
 
 /*
   X-Content-Type-Options: nosniff

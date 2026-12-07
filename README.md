@@ -64,8 +64,9 @@ when you change a price on Etsy, change it here too. The "instead of $15" and
 swap its "Notify me" button for a "Buy on Etsy" button; a comment in the card shows
 where.
 
-**Handmade.** The Christmas Tree Frogs ornament set has its own section near the top,
-with its price and Etsy link. When the season is over or the set sells out, delete
+**Small frogs.** The section near the top (`id="handmade"`, where the "Shop" link
+lands) has two cards: the Frog Stitch Markers and the Christmas Tree Frogs ornament
+set, each with its price and Etsy link. When the season is over or the set sells out, delete
 that `<section id="handmade">` and the "Handmade" link in the top bar, or swap in the
 next handmade piece.
 

@@ -41,7 +41,7 @@ def main():
     # the shared stylesheet goes inline, so its font and image addresses
     # get picked up by the same pass as the page's own
     css = (SITE / 'site.css').read_text()
-    html = html.replace('<link rel="stylesheet" href="site.css">', '<style>\n' + css + '</style>')
+    html = re.sub(r'<link rel="stylesheet" href="site\.css(\?[^"]*)?">', lambda m: '<style>\n' + css + '</style>', html)
 
     refs = set(re.findall(r"""(?:src=|href=|url\()['"]?((?:assets|fonts)/[^'")\s>]+)""", html))
     swapped = 0
