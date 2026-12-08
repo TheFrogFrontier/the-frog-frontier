@@ -347,6 +347,14 @@ strong{font-weight:600;}
 .door.is-closed .door__num{background:var(--paper);}
 .door.is-today{box-shadow:var(--offset-pink);}
 .door.is-today .door__num{background:var(--pink);}
+
+/* ------------------------------------------- dot grid and mail stripe */
+/* A faint dot grid on the lighter paper ground. The darker panels and cards stay plain. */
+body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1.5px);background-size:22px 22px;}
+/* Airmail stripe along the top edge of the email signup panel. */
+.signup{padding-top:calc(clamp(24px,5vw,48px) + 16px);}
+.signup::before{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:16px;border-bottom:2px solid var(--ink);
+  background:repeating-linear-gradient(135deg,var(--pink) 0 18px,var(--paper) 18px 26px,var(--ink) 26px 44px,var(--paper) 44px 52px);}
 </style>
 </head>
 <body>
