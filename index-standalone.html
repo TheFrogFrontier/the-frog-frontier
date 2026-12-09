@@ -355,6 +355,9 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
 .signup{padding-top:calc(clamp(24px,5vw,48px) + 16px);}
 .signup::before{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:16px;border-bottom:2px solid var(--ink);
   background:repeating-linear-gradient(135deg,var(--pink) 0 18px,var(--paper) 18px 26px,var(--ink) 26px 44px,var(--paper) 44px 52px);}
+
+/* Even out the centered lines in the opening text so no word is left alone on a line */
+.hero__copy p{text-wrap:balance;}
 </style>
 </head>
 <body>
@@ -394,8 +397,9 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
       <div class="hero__copy">
         <p class="hero__lead">Frog care, written down.</p>
         <p>Printable handbooks and logs, frog stitch markers, little frogs made by hand, 3D files for things that
-          go inside the tank, and videos showing how it all works. Made by four brothers, inspired by their pet frog, Jade,
-          for the people who keep frogs and the sitters left holding the misting bottle.</p>
+          go inside the tank, and videos showing how it all works.</p>
+        <p>Made by four brothers, inspired by their pet frog, Jade, for the people who keep
+          frogs and the sitters left holding the misting&nbsp;bottle.</p>
         <div class="hero__actions">
           <a class="ff-btn" href="#printables">See the printables</a>
           <a class="ff-btn ff-btn--ghost" href="#updates">Get new-release emails</a>
