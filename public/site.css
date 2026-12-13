@@ -418,3 +418,9 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
 .insta__feed .instagram-media{margin:0!important;min-width:0!important;max-width:100%!important;width:100%!important;padding:var(--space-4);border:2px solid var(--ink)!important;border-radius:var(--radius-md)!important;background:var(--paper);box-shadow:var(--offset-yellow)!important;}
 .fmap-page .fmap{max-width:920px;}
 .fmap-page .section--tight{padding-top:0;}
+
+/* Top menu: the knitting helper link, and room for four links on phones */
+.nav .nav__new{padding:6px 12px;border:2px solid var(--ink);border-radius:var(--radius-pill);background:var(--yellow);}
+.nav .nav__new:hover{border-color:var(--ink);background:var(--paper);}
+@media (max-width:480px){.nav{gap:9px;}.nav a{font-size:14px;}.nav .nav__new{padding:5px 9px;}.mark__name{display:none;}}
+@media (max-width:350px){.nav{gap:7px;}.nav a{font-size:13px;}}
