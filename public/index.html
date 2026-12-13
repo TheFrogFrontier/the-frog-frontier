@@ -23,7 +23,7 @@
 <meta property="og:image" content="https://thefrogfrontier.com/assets/social-1200x630.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/Fredoka.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=1211">
+<link rel="stylesheet" href="site.css?v=1212">
 </head>
 <body>
 
@@ -91,7 +91,8 @@
         for the tree. Both are made in small batches and ship within the US only.</p>
       <p>Shopping for a frog person? <a href="/field-notes/gifts-for-frog-lovers/">Read the gift
         guide</a>. Wondering why knitters talk about frogs?
-        <a href="/field-notes/what-is-frogging-in-knitting/">Read what frogging means</a>.</p>
+        <a href="/field-notes/what-is-frogging-in-knitting/">Read what frogging means</a>, or
+        <a href="/should-i-frog-it/">ask the frog whether to frog it</a>.</p>
 
       <ul class="grid grid--products" style="margin-top:var(--space-8)">
         <li class="wide">
@@ -679,6 +680,16 @@
     </div>
   </section>
 
+  <section class="section insta" id="instagram">
+    <div class="wrap">
+      <span class="ff-eyebrow">On Instagram</span>
+      <h2 class="ff-title">@thefrogfrontier</h2>
+      <p style="margin-top:var(--space-6)">New frogs, works in progress and the occasional knitting rescue.</p>
+      <div class="insta__feed" data-insta="thefrogfrontier"></div>
+      <p><a class="ff-btn" href="https://www.instagram.com/thefrogfrontier/" target="_blank" rel="noopener">Follow on Instagram</a></p>
+    </div>
+  </section>
+
 </main>
 
 <footer class="foot">
@@ -692,8 +703,9 @@
       <p class="follow">Follow along at @TheFrogFrontier:
         <a href="https://www.youtube.com/@TheFrogFrontier" data-link>YouTube</a>
         <a href="https://x.com/TheFrogFrontier" data-link>X</a>
+        <a href="https://www.instagram.com/thefrogfrontier/" data-link>Instagram</a>
         <a href="https://www.etsy.com/shop/TheFrogFrontier" data-link>Etsy</a></p>
-      <p><a href="/field-notes/">Field Notes</a> &middot; <a href="/field-notes/gifts-for-frog-lovers/">Gift guide</a></p>
+      <p><a href="/field-notes/">Field Notes</a> &middot; <a href="/field-notes/gifts-for-frog-lovers/">Gift guide</a> &middot; <a href="/should-i-frog-it/">Should I frog it?</a></p>
     </div>
     <div>
       <p>&copy; <span id="yr">2026</span> The Frog Frontier. Artwork and text are original.<br>
@@ -791,6 +803,17 @@
     });
   } catch (e) { say('warn', '[Frog Frontier] video players unavailable:', e); }
 
+})();
+</script>
+<script>
+(function(){
+  var box=document.querySelector('.insta__feed'); if(!box) return; var done=false;
+  function load(){ if(done) return; done=true;
+    var u='https://www.instagram.com/'+box.getAttribute('data-insta')+'/';
+    box.innerHTML='<blockquote class="instagram-media" data-instgrm-permalink="'+u+'?utm_source=ig_embed" data-instgrm-version="14"><a href="'+u+'" target="_blank" rel="noopener">See our latest posts on Instagram</a></blockquote>';
+    var s=document.createElement('script'); s.async=true; s.src='https://www.instagram.com/embed.js'; document.body.appendChild(s); }
+  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ io.disconnect(); load(); } },{rootMargin:'500px'}); io.observe(box); }
+  else load();
 })();
 </script>
 </body>

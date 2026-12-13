@@ -350,60 +350,71 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
 .post .steps li:last-child{padding-bottom:0;}
 @media (max-width:560px){.post__table table{font-size:14px;}.post__table th{font-size:14px;}.post__table th,.post__table td{padding:8px;}}
 
-/* Frog it or fix it: the yes/no map in the frogging note */
-.fmap{position:relative;margin-top:var(--space-8);}
-.fmap__bar{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:40px;margin:0 0 var(--space-6);font:500 15px/1.3 var(--font-display);}
-.fmap__reset{padding:7px 16px;border:2px solid var(--ink);border-radius:var(--radius-pill);background:var(--paper);color:var(--ink);font:600 14px/1 var(--font-display);cursor:pointer;}
-.fmap__trail{position:relative;list-style:none;margin:0;padding:0;display:grid;gap:var(--space-8);}
-.fmap__trail::before{content:"";position:absolute;left:30px;top:20px;bottom:40px;width:6px;border:2px solid var(--ink);border-radius:var(--radius-pill);background:var(--green);}
-.fmap__row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-8);align-items:center;}
-.fmap__row:not(.fmap__row--end)::before{content:"";position:absolute;left:calc(50% - 16px);right:calc(50% - 16px);top:50%;border-top:2px dashed var(--ink);}
-.fmap__q,.fmap__r{position:relative;z-index:1;padding:var(--space-4) var(--space-6);border:2px solid var(--ink);transition:opacity .3s;}
-.fmap__q{border-radius:var(--radius-md);background:var(--paper);box-shadow:var(--offset-yellow);}
-.fmap__r{border-radius:4px 34px 4px 34px;background:var(--paper-deep);overflow:hidden;isolation:isolate;}
-.fmap__q:focus,.fmap__r:focus{outline:none;}
-.fmap__n{display:grid;place-items:center;width:30px;height:30px;margin-bottom:var(--space-2);border:2px solid var(--ink);border-radius:50%;background:var(--yellow);font:700 15px/1 var(--font-display);}
+/* Should I frog it? The canopy trail for knitters */
+.fmap{position:relative;margin-top:var(--space-8);border:2px solid var(--ink);border-radius:var(--radius-md);background:var(--paper);box-shadow:6px 6px 0 var(--ink);overflow:hidden;}
 .fmap p{margin:0;}
-.fmap__ask{font:600 18px/1.3 var(--font-display);}
-.fmap__hint{margin-top:4px!important;font-size:15px;line-height:1.4;}
-.fmap__btns{margin-top:var(--space-3)!important;display:flex;gap:var(--space-2);}
-.fmap__btn{min-width:72px;padding:9px 18px;border:2px solid var(--ink);border-radius:var(--radius-pill);background:var(--ink);color:var(--paper);font:600 16px/1 var(--font-display);cursor:pointer;}
-.fmap__btn[data-a="no"]{background:var(--paper);color:var(--ink);}
-.fmap__key{margin-top:var(--space-2)!important;font:500 13px/1.3 var(--font-display);}
-.fmap__tag{font:400 15px/1.2 var(--font-script,var(--font-display));color:var(--teal);}
-.fmap .fmap__r h3{margin:2px 0 4px;font:700 20px/1.2 var(--font-display);color:var(--ink);}
-.fmap__adv{font-size:15px;line-height:1.45;}
-.fmap__leaf{position:absolute;z-index:-1;right:-18px;bottom:-22px;width:120px;height:auto;opacity:.5;mix-blend-mode:multiply;transform:rotate(-14deg);}
-.fmap__end{grid-column:1/-1;max-width:420px;margin-left:64px;background:var(--yellow);box-shadow:var(--offset-pink);overflow:visible;}
-.fmap__end .fmap__leaf{display:none;}
-.fmap__frog{position:absolute;z-index:3;left:0;top:0;width:84px;height:84px;border-radius:50%;background:var(--yellow);pointer-events:none;transition:transform .7s cubic-bezier(.3,1.3,.5,1);}
+.fmap__head{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-4);padding:var(--space-6) clamp(16px,4vw,40px) var(--space-4);border-bottom:2px dashed var(--ink);}
+.fmap__eyebrow{font:400 15px/1.3 var(--font-script);color:#C2187F;}
+.fmap__title{margin-top:4px!important;font:700 clamp(26px,4.4vw,38px)/1.1 var(--font-display);color:var(--ink);}
+.fmap__reset{flex:none;padding:9px 18px;border:2px solid var(--ink);border-radius:var(--radius-sm);background:var(--paper);color:var(--ink);font:600 15px/1 var(--font-display);cursor:pointer;}
+.fmap__trailwrap{position:relative;padding:clamp(72px,13vw,104px) clamp(4px,2vw,24px) var(--space-6);background:var(--paper-deep);border-bottom:2px solid var(--ink);}
+.fmap__trail{position:relative;z-index:1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));}
+.fmap__perch{display:grid;justify-items:center;gap:var(--space-2);text-align:center;}
+.fmap__art{position:relative;display:block;width:clamp(44px,13vw,104px);aspect-ratio:1/1;isolation:isolate;}
+.fmap__art .ff-disc{position:absolute;inset:4%;width:auto;border-radius:50%;}
+.fmap__art .fmap__dot{inset:auto -4% 2% auto;width:42%;height:42%;mix-blend-mode:multiply;}
+.fmap__art img{position:absolute;left:-4%;top:10%;width:108%;height:86%;object-fit:contain;mix-blend-mode:multiply;}
+.fmap__label{font:500 clamp(11px,2.6vw,15px)/1.2 var(--font-display);color:var(--ink);}
+.fmap__path{position:absolute;z-index:0;left:clamp(4px,2vw,24px);bottom:calc(var(--space-6) + clamp(34px,8vw,64px));width:calc(100% - 2*clamp(4px,2vw,24px));height:clamp(30px,7vw,60px);overflow:visible;}
+.fmap__path path{stroke:var(--ink);stroke-width:3;stroke-dasharray:3 9;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.55;}
+.fmap__frog{position:absolute;z-index:3;left:0;top:0;width:clamp(56px,12vw,88px);aspect-ratio:1/1;border:4px solid var(--paper);border-radius:50%;background:var(--yellow);box-shadow:0 0 0 2px var(--ink);pointer-events:none;transition:transform .7s cubic-bezier(.3,1.3,.5,1);}
 .fmap__frog[hidden]{display:none;}
 .fmap__frog img{position:absolute;left:9%;top:18%;width:82%;height:auto;}
-.fmap__frog::after{content:"";position:absolute;right:-2px;bottom:2px;width:26%;height:26%;border-radius:50%;background:var(--pink);mix-blend-mode:multiply;}
+.fmap__frog::after{content:"";position:absolute;right:2%;bottom:6%;width:26%;height:26%;border-radius:50%;background:var(--pink);mix-blend-mode:multiply;}
 .fmap__frog.is-hop{animation:fmap-hop .7s ease;}
-@keyframes fmap-hop{0%,100%{margin-top:0}45%{margin-top:-34px}}
-/* interactive state: the map stays readable, and the frog shows where you are */
-.fmap.is-live .fmap__q>*,.fmap.is-live .fmap__r>*{opacity:.45;transition:opacity .3s;}
-.fmap.is-live .is-seen>*{opacity:1;}
-.fmap.is-live .fmap__r.is-seen>.fmap__leaf{opacity:.5;}
-.fmap.is-live .fmap__q:not(.is-here){box-shadow:none;}
-.fmap.is-live .fmap__end:not(.is-here){background:var(--paper-deep);box-shadow:none;}
-.fmap.is-live .fmap__btns,.fmap.is-live .fmap__key,.fmap.is-live .fmap__adv{display:none;}
-.fmap.is-live .fmap__q.is-here .fmap__btns{display:flex;}
-.fmap.is-live .fmap__q.is-here .fmap__key,.fmap.is-live .fmap__r.is-seen .fmap__adv{display:block;}
-.fmap.is-live .fmap__r.is-here{background:var(--yellow);box-shadow:var(--offset-pink);}
-.fmap.is-live .fmap__q.is-done{box-shadow:none;}
-.fmap.is-live .fmap__q.is-yes .fmap__ask::after{content:" Yes.";color:var(--teal);}
-.fmap.is-live .fmap__q.is-no .fmap__ask::after{content:" No.";color:var(--teal);}
-.fmap:not(.is-live) .fmap__bar{display:none;}
-@media (max-width:640px){
-  .fmap__trail{gap:var(--space-6);}
-  .fmap__trail::before{left:14px;}
-  .fmap__row{grid-template-columns:minmax(0,1fr);gap:var(--space-3);padding-left:38px;}
-  .fmap__row:not(.fmap__row--end)::before{display:none;}
-  .fmap__r{margin-left:28px;}
-  .fmap__end{margin-left:0;}
-  .fmap__frog{width:68px;height:68px;}
-  .fmap__leaf{width:88px;right:-14px;bottom:-18px;}
+@keyframes fmap-hop{0%,100%{margin-top:0}45%{margin-top:-26px}}
+.fmap__body{padding:var(--space-8) clamp(16px,4vw,40px);}
+.fmap__status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.fmap__panel:focus{outline:none;}
+.fmap__panel+.fmap__panel{margin-top:var(--space-12);}
+.fmap__where{font:400 16px/1.3 var(--font-script);color:var(--teal);}
+.fmap .fmap__ask{margin:var(--space-2) 0 var(--space-3);max-width:22em;font:700 clamp(24px,4vw,34px)/1.18 var(--font-display);color:var(--ink);text-wrap:balance;}
+.fmap__hint,.fmap__verdict p,.fmap__verdict li{max-width:40em;font-size:17px;line-height:1.5;}
+.fmap__verdict p+p,.fmap__verdict ul{margin-top:var(--space-3);}
+.fmap__verdict ul{padding-left:22px;}
+.fmap__verdict li{margin-top:var(--space-2);}
+.fmap__verdict li::marker{color:var(--pink);}
+.fmap__btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4);max-width:680px;margin-top:var(--space-6);}
+.fmap__btn{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:var(--space-4) var(--space-6);border:2px solid var(--ink);border-radius:var(--radius-sm);background:var(--paper-deep);color:var(--ink);text-align:left;cursor:pointer;font-family:var(--font-display);}
+.fmap__btn:hover,.fmap__btn:focus-visible{background:var(--yellow);}
+.fmap__btn b{display:block;font:700 22px/1.2 var(--font-display);}
+.fmap__btn small{display:block;margin-top:2px;font:400 14px/1.3 var(--font-display);}
+.fmap__ico{position:relative;flex:none;width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;background:var(--paper);}
+.fmap__ico::before,.fmap__ico::after{content:"";position:absolute;background:var(--ink);border-radius:2px;}
+.fmap__ico--yes::before{left:8px;top:17px;width:8px;height:2.5px;transform:rotate(45deg);}
+.fmap__ico--yes::after{left:12px;top:15px;width:14px;height:2.5px;transform:rotate(-48deg);}
+.fmap__ico--no::before,.fmap__ico--no::after{left:9px;top:15px;width:14px;height:2.5px;}
+.fmap__ico--no::before{transform:rotate(45deg);} .fmap__ico--no::after{transform:rotate(-45deg);}
+.fmap__plain{margin-top:var(--space-3)!important;font-size:15px;}
+/* interactive state: one panel at a time, and the frog marks the perch */
+.fmap.is-live .fmap__panel{display:none;margin-top:0;}
+.fmap.is-live .fmap__panel.is-on{display:block;}
+.fmap.is-live .fmap__plain{display:none;}
+.fmap.is-live .fmap__perch:not(.is-seen) .fmap__art{opacity:.45;}
+.fmap.is-live .fmap__perch:not(.is-here) .fmap__label{opacity:.6;}
+.fmap.is-live .fmap__perch.is-here .fmap__label{font-weight:700;}
+.fmap:not(.is-live) .fmap__reset,.fmap:not(.is-live) .fmap__btns{display:none;}
+.fmap:not(.is-live) .fmap__trailwrap{padding-top:var(--space-6);}
+@media (max-width:560px){
+  .fmap__label span{display:none;}
+  .fmap__btns{grid-template-columns:minmax(0,1fr);gap:var(--space-3);}
+  .fmap__head{flex-wrap:wrap;}
 }
 @media (prefers-reduced-motion:reduce){.fmap__frog{transition:none;}}
+
+/* Instagram feed block (loads from Instagram only when scrolled near) */
+.insta__feed{max-width:540px;margin:var(--space-8) 0 var(--space-6);}
+.insta__feed:empty{min-height:1px;margin:var(--space-4) 0;}
+.insta__feed .instagram-media{margin:0!important;min-width:0!important;max-width:100%!important;width:100%!important;padding:var(--space-4);border:2px solid var(--ink)!important;border-radius:var(--radius-md)!important;background:var(--paper);box-shadow:var(--offset-yellow)!important;}
+.fmap-page .fmap{max-width:920px;}
+.fmap-page .section--tight{padding-top:0;}

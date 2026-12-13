@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should I frog it? An interactive guide for knitters | The Frog Frontier</title>
+<meta name="description" content="An interactive yes or no guide for knitters. Answer up to four questions and our frog hops along the canopy trail to a verdict: leave it, tink it, fix it in place, or frog it.">
+<link rel="canonical" href="https://thefrogfrontier.com/should-i-frog-it/">
+<meta name="theme-color" content="#F4EFE2">
+<link rel="icon" href="/assets/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+<meta property="og:title" content="Should I frog it? An interactive guide for knitters">
+<meta property="og:description" content="An interactive yes or no guide for knitters. Answer up to four questions and our frog hops along the canopy trail to a verdict: leave it, tink it, fix it in place, or frog it.">
+<meta property="og:image" content="https://thefrogfrontier.com/assets/social-1200x630.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thefrogfrontier.com/should-i-frog-it/">
+<link rel="preload" href="/fonts/Fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=1212">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Should I frog it?",
+  "description": "An interactive yes or no guide for knitters. Answer up to four questions and our frog hops along the canopy trail to a verdict: leave it, tink it, fix it in place, or frog it.",
+  "url": "https://thefrogfrontier.com/should-i-frog-it/",
+  "publisher": {
+   "@type": "Organization",
+   "name": "The Frog Frontier",
+   "url": "https://thefrogfrontier.com/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://thefrogfrontier.com/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Should I frog it?",
+    "item": "https://thefrogfrontier.com/should-i-frog-it/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="/">
+      <span class="mark__logo" aria-hidden="true">
+        <span class="ff-disc ff-disc--yellow" style="inset:0"></span>
+        <span class="ff-disc ff-disc--pink" style="width:40%;right:-6%;bottom:-4%"></span>
+        <img src="/assets/frog-teal.webp" alt="" width="640" height="514" style="width:78%;left:9%;top:20%">
+      </span>
+      <span class="mark__name">The Frog<br>Frontier</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="/#handmade">Shop</a>
+      <a href="/#videos">Videos</a>
+      <a href="/field-notes/">Field Notes</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fmap-page">
+  <section class="page">
+    <div class="wrap">
+      <span class="ff-eyebrow">For knitters</span>
+      <h1>Should I frog it?</h1>
+      <p style="max-width:640px">Made a mistake in your knitting? You might not have to rip it out. Answer yes or no
+        and our frog will hop along the canopy trail to a verdict. Three of the four endings keep your
+        knitting on the needle.</p>
+      <div class="fmap" id="fmap">
+        <div class="fmap__head">
+          <div>
+            <p class="fmap__eyebrow">Interactive knitting helper &middot; Tropical canopy trail</p>
+            <p class="fmap__title">Should I frog it?</p>
+          </div>
+          <button type="button" class="fmap__reset">Start over</button>
+        </div>
+        <div class="fmap__trailwrap">
+          <svg class="fmap__path" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M100 50 C170 20 230 20 300 50 S430 80 500 50 S630 20 700 50 S830 80 900 50" fill="none"/></svg>
+          <ol class="fmap__trail">
+            <li class="fmap__perch" data-perch="0">
+              <span class="fmap__art"><span class="ff-disc ff-disc--yellow"></span><img src="/assets/leaf-monstera.webp" alt=""></span>
+              <span class="fmap__label"><b>01</b><span> &middot; Monstera</span></span>
+            </li>
+            <li class="fmap__perch" data-perch="1">
+              <span class="fmap__art"><span class="ff-disc ff-disc--pink"></span><img src="/assets/leaf-frond.webp" alt=""></span>
+              <span class="fmap__label"><b>02</b><span> &middot; Fern frond</span></span>
+            </li>
+            <li class="fmap__perch" data-perch="2">
+              <span class="fmap__art"><span class="ff-disc ff-disc--yellow"></span><img src="/assets/leaf-heart.webp" alt=""></span>
+              <span class="fmap__label"><b>03</b><span> &middot; Heart leaf</span></span>
+            </li>
+            <li class="fmap__perch" data-perch="3">
+              <span class="fmap__art"><span class="ff-disc ff-disc--green"></span><img src="/assets/leaf-banana.webp" alt=""></span>
+              <span class="fmap__label"><b>04</b><span> &middot; Banana leaf</span></span>
+            </li>
+            <li class="fmap__perch" data-perch="4">
+              <span class="fmap__art"><span class="ff-disc ff-disc--yellow"></span><span class="ff-disc ff-disc--pink fmap__dot"></span><img src="/assets/leaf-monstera.webp" alt="" style="transform:rotate(40deg)"></span>
+              <span class="fmap__label"><b>05</b><span> &middot; Verdict</span></span>
+            </li>
+          </ol>
+          <span class="fmap__frog" hidden><img src="/assets/frog-teal.webp" alt="" width="640" height="514"></span>
+        </div>
+        <div class="fmap__body">
+          <p class="fmap__status" aria-live="polite"></p>
+          <section class="fmap__panel" data-q="0" data-yes="frog" data-no="1" tabindex="-1">
+            <p class="fmap__where">Perch 1 &middot; Monstera leaf</p>
+            <h2 class="fmap__ask">Does the mistake change the fit, symmetry or gauge of your project?</h2>
+            <p class="fmap__hint">Think missed raglan increases, the wrong needle size, a twisted cast-on join, or a sleeve shaping error.</p>
+            <div class="fmap__btns">
+              <button type="button" class="fmap__btn" data-a="yes"><span><b>Yes</b><small>Hop to the advice</small></span><i class="fmap__ico fmap__ico--yes" aria-hidden="true"></i></button>
+              <button type="button" class="fmap__btn" data-a="no"><span><b>No</b><small>Hop to the next perch</small></span><i class="fmap__ico fmap__ico--no" aria-hidden="true"></i></button>
+            </div>
+            <p class="fmap__plain"><strong>Yes:</strong> frog it. <strong>No:</strong> go to perch 2.</p>
+          </section>
+          <section class="fmap__panel" data-q="1" data-yes="tink" data-no="2" tabindex="-1">
+            <p class="fmap__where">Perch 2 &middot; Fern frond</p>
+            <h2 class="fmap__ask">Is it in the row you&rsquo;re on, or the one just below?</h2>
+            <p class="fmap__hint">Count down from your needle. One or two rows is close enough to walk back.</p>
+            <div class="fmap__btns">
+              <button type="button" class="fmap__btn" data-a="yes"><span><b>Yes</b><small>Hop to the advice</small></span><i class="fmap__ico fmap__ico--yes" aria-hidden="true"></i></button>
+              <button type="button" class="fmap__btn" data-a="no"><span><b>No</b><small>Hop to the next perch</small></span><i class="fmap__ico fmap__ico--no" aria-hidden="true"></i></button>
+            </div>
+            <p class="fmap__plain"><strong>Yes:</strong> tink it. <strong>No:</strong> go to perch 3.</p>
+          </section>
+          <section class="fmap__panel" data-q="2" data-yes="spot" data-no="3" tabindex="-1">
+            <p class="fmap__where">Perch 3 &middot; Heart leaf</p>
+            <h2 class="fmap__ask">Is it only a few stitches wide?</h2>
+            <p class="fmap__hint">A dropped or twisted stitch, a knit where a purl should be, a cable crossed the wrong way, one stitch in the wrong color, or a count that&rsquo;s off by one or two.</p>
+            <div class="fmap__btns">
+              <button type="button" class="fmap__btn" data-a="yes"><span><b>Yes</b><small>Hop to the advice</small></span><i class="fmap__ico fmap__ico--yes" aria-hidden="true"></i></button>
+              <button type="button" class="fmap__btn" data-a="no"><span><b>No</b><small>Hop to the next perch</small></span><i class="fmap__ico fmap__ico--no" aria-hidden="true"></i></button>
+            </div>
+            <p class="fmap__plain"><strong>Yes:</strong> fix it in place. <strong>No:</strong> go to perch 4.</p>
+          </section>
+          <section class="fmap__panel" data-q="3" data-yes="frog" data-no="leave" tabindex="-1">
+            <p class="fmap__where">Perch 4 &middot; Banana leaf</p>
+            <h2 class="fmap__ask">Can you still see it from arm&rsquo;s length?</h2>
+            <p class="fmap__hint">Lay the piece flat and step back. Uneven stitches and wobbly edges usually even out when you block. A wrong stitch won&rsquo;t.</p>
+            <div class="fmap__btns">
+              <button type="button" class="fmap__btn" data-a="yes"><span><b>Yes</b><small>Hop to the advice</small></span><i class="fmap__ico fmap__ico--yes" aria-hidden="true"></i></button>
+              <button type="button" class="fmap__btn" data-a="no"><span><b>No</b><small>Hop to the advice</small></span><i class="fmap__ico fmap__ico--no" aria-hidden="true"></i></button>
+            </div>
+            <p class="fmap__plain"><strong>Yes:</strong> frog it. <strong>No:</strong> leave it, then block it.</p>
+          </section>
+          <section class="fmap__panel fmap__verdict" data-v="frog" tabindex="-1">
+            <p class="fmap__where">Verdict</p>
+            <h2 class="fmap__ask">Frog it</h2>
+            <p>Rip it, rip it. This one won&rsquo;t block out, and you&rsquo;ll see it every time you pick the piece up. Put a lifeline through a good row below the mistake, take the needle out and pull back to it.</p>
+            <p><a href="/field-notes/what-is-frogging-in-knitting/#how-to-frog">How to frog without losing your stitches</a></p>
+          </section>
+          <section class="fmap__panel fmap__verdict" data-v="tink" tabindex="-1">
+            <p class="fmap__where">Verdict</p>
+            <h2 class="fmap__ask">Tink it</h2>
+            <p>Keep the needle in and undo one stitch at a time until you reach the mistake. It&rsquo;s slow, but nothing can run away from you.</p>
+          </section>
+          <section class="fmap__panel fmap__verdict" data-v="spot" tabindex="-1">
+            <p class="fmap__where">Verdict</p>
+            <h2 class="fmap__ask">Fix it in place</h2>
+            <p>You can mend this without ripping back the whole width. Pick the fix that matches:</p>
+            <ul>
+              <li><strong>One stitch dropped, twisted or knit for purl:</strong> ladder down. Drop only that stitch to the mistake, then work it back up with a crochet hook.</li>
+              <li><strong>A cable or a few stitches side by side:</strong> drop just that section and knit it back up row by row on two double-pointed needles.</li>
+              <li><strong>One stitch in the wrong color:</strong> finish first, then cover it with duplicate stitch.</li>
+              <li><strong>Count off by one or two:</strong> sneak in an increase or knit two together on the next row, somewhere it won&rsquo;t show. Skip this for lace.</li>
+            </ul>
+          </section>
+          <section class="fmap__panel fmap__verdict" data-v="leave" tabindex="-1">
+            <p class="fmap__where">Verdict</p>
+            <h2 class="fmap__ask">Leave it, then block it</h2>
+            <p>If you can&rsquo;t see it from arm&rsquo;s length, nobody else will. Keep knitting. When you finish, soak the piece, pin it to shape and let it dry. Blocking evens out stitches and edges.</p>
+          </section>
+        </div>
+      </div>
+
+      <p style="max-width:640px;margin-top:var(--space-8)">New to the word? Read
+        <a href="/field-notes/what-is-frogging-in-knitting/">what frogging means in knitting</a>, and meet the
+        <a href="/#handmade">frog stitch markers</a> that keep you company while you fix it.</p>
+    </div>
+  </section>
+  <section class="section insta" id="instagram">
+    <div class="wrap">
+      <span class="ff-eyebrow">On Instagram</span>
+      <h2 class="ff-title">@thefrogfrontier</h2>
+      <p style="margin-top:var(--space-6)">New frogs, works in progress and the occasional knitting rescue.</p>
+      <div class="insta__feed" data-insta="thefrogfrontier"></div>
+      <p><a class="ff-btn" href="https://www.instagram.com/thefrogfrontier/" target="_blank" rel="noopener">Follow on Instagram</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="foot__name">The Frog Frontier</p>
+      <p>Care guides, handmade frogs, 3D files and videos for frog keepers.<br>
+        <a href="mailto:hello@thefrogfrontier.com">hello@thefrogfrontier.com</a></p>
+      <p class="follow">Follow along at @TheFrogFrontier:
+        <a href="https://www.youtube.com/@TheFrogFrontier" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://x.com/TheFrogFrontier" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/thefrogfrontier/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.etsy.com/shop/TheFrogFrontier" target="_blank" rel="noopener">Etsy</a></p>
+    </div>
+    <div>
+      <p>&copy; 2026 The Frog Frontier. Artwork and text are original.<br>
+        Not veterinary advice.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var m=document.getElementById('fmap'); if(!m) return;
+  var perches=[].slice.call(m.querySelectorAll('.fmap__perch')), panels=[].slice.call(m.querySelectorAll('.fmap__panel')),
+      frog=m.querySelector('.fmap__frog'), wrap=m.querySelector('.fmap__trailwrap'), status=m.querySelector('.fmap__status'),
+      last=perches.length-1, here=0, calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  m.classList.add('is-live'); frog.hidden=false;
+  function place(){ var a=wrap.getBoundingClientRect(), b=perches[here].querySelector('.fmap__art').getBoundingClientRect();
+    frog.style.transform='translate('+(b.left+b.width/2-a.left-frog.offsetWidth/2)+'px,'+(b.top-a.top-frog.offsetHeight*0.86)+'px)'; }
+  function show(panel,perch,first){
+    panels.forEach(function(p){ p.classList.toggle('is-on',p===panel); });
+    perches.forEach(function(p,i){ p.classList.toggle('is-here',i===perch); if(i===perch) p.classList.add('is-seen'); });
+    here=perch; place();
+    if(!calm&&!first){ frog.classList.remove('is-hop'); void frog.offsetWidth; frog.classList.add('is-hop'); }
+    status.textContent=panel.querySelector('.fmap__where').textContent+': '+panel.querySelector('.fmap__ask').textContent;
+    if(!first) panel.focus({preventScroll:true});
+  }
+  function q(i){ return m.querySelector('.fmap__panel[data-q="'+i+'"]'); }
+  function start(first){ perches.forEach(function(p){ p.classList.remove('is-seen'); }); show(q(0),0,first); }
+  m.addEventListener('click',function(e){
+    var b=e.target.closest('.fmap__btn'); if(b){ var p=b.closest('.fmap__panel'), to=p.getAttribute('data-'+b.dataset.a);
+      if(/^[0-9]+$/.test(to)) show(q(+to),+to); else show(m.querySelector('.fmap__panel[data-v="'+to+'"]'),last); return; }
+    if(e.target.closest('.fmap__reset')) start(false);
+  });
+  window.addEventListener('resize',place); window.addEventListener('load',place);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(place);
+  start(true);
+})();
+</script>
+<script>
+(function(){
+  var box=document.querySelector('.insta__feed'); if(!box) return; var done=false;
+  function load(){ if(done) return; done=true;
+    var u='https://www.instagram.com/'+box.getAttribute('data-insta')+'/';
+    box.innerHTML='<blockquote class="instagram-media" data-instgrm-permalink="'+u+'?utm_source=ig_embed" data-instgrm-version="14"><a href="'+u+'" target="_blank" rel="noopener">See our latest posts on Instagram</a></blockquote>';
+    var s=document.createElement('script'); s.async=true; s.src='https://www.instagram.com/embed.js'; document.body.appendChild(s); }
+  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ io.disconnect(); load(); } },{rootMargin:'500px'}); io.observe(box); }
+  else load();
+})();
+</script>
+</body>
+</html>
