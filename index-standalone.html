@@ -508,6 +508,13 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
 .ff-card--link .ff-card__name a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;}
 .ff-card--link .ff-btn{position:relative;z-index:2;}
 .ff-card--link:hover .ff-card__name a{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;}
+
+/* Shopify buy button: sits where the old Etsy button was; the Etsy link stays beside it */
+.buy{display:inline-block;vertical-align:middle;min-width:140px;min-height:50px;position:relative;z-index:2;}
+.buy.is-off{display:none;}
+.buy iframe{display:block;}
+.prod__buy{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4);}
+.ff-card__btns{align-items:center;}
 </style>
 </head>
 <body>
@@ -547,16 +554,16 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
       <p class="ff-hero__est">Est. 2026</p>
       <div class="hero__copy">
         <p class="hero__lead">Frog care, written down.</p>
-        <p>Printable handbooks and logs, frog stitch markers, 3D files for things that
-          go inside the tank, and videos showing how it all works.</p>
+        <p>Printable handbooks and logs, frog stitch markers, 3D files to
+          print yourself, and videos showing how it all works.</p>
         <p>Made by four brothers, inspired by their pet frog, Jade, for the people who keep
           frogs and the sitters left holding the misting&nbsp;bottle.</p>
         <div class="hero__actions">
           <a class="ff-btn" href="#printables">See the printables</a>
           <a class="ff-btn ff-btn--ghost" href="#updates">Get new-release emails</a>
         </div>
-        <p class="hero__note">Everything is sold through our Etsy shop. Printables are ready to
-          download the moment you pay. Stitch markers ship within the US.</p>
+        <p class="hero__note">Buy the stitch markers right here or on Etsy. Printables are sold through
+          our Etsy shop and are ready to download the moment you pay. Stitch markers ship within the US.</p>
       </div>
     </div>
 
@@ -606,14 +613,13 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
             </ul>
             <div class="ff-card__row">
               <span class="ff-card__price">$30<small>set of 6</small></span>
-              <a class="ff-btn" href="https://www.etsy.com/listing/4634497633/frog-stitch-markers-set-of-6-frogs-of" data-link>Buy on Etsy</a>
+              <span class="ff-card__btns"><span class="buy" data-buy="10778046824730"></span>
+              <a class="ff-btn ff-btn--ghost buy__alt" href="https://www.etsy.com/listing/4634497633/frog-stitch-markers-set-of-6-frogs-of" data-link>Buy on Etsy</a></span>
             </div>
             </div>
           </article>
         </li>
       </ul>
-      <p class="fineprint" style="margin-top:var(--space-8)!important">These are knitting tools, not toys. They are small enough to swallow, so keep them away
-        from young children and pets.</p>
     </div>
   </section>
 
@@ -765,34 +771,33 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
       <div class="section__intro">
         <span class="ff-eyebrow">In the works</span>
         <h2 class="ff-title">3D files</h2>
-        <p>STL files for things that go inside a terrarium, designed around what a frog
-          actually does rather than what looks good on a shelf. These are still being tested
-          and printed. Each one will be watertight, print without supports, and come with the
-          settings we used. Sign up below to hear when they&rsquo;re ready.</p>
+        <p>Free STL files for small fishing gear you can print yourself and carry to the pond
+          in a pocket. Both are still being test-printed. Each one will print without supports
+          and come with the settings we used. Sign up below to hear when they&rsquo;re ready.</p>
       </div>
 
       <ul class="grid">
         <li>
           <article class="ff-card ff-card--soon">
             <div class="card__top">
-              <h3 class="ff-card__name">Rowboat water dish</h3>
+              <h3 class="ff-card__name">Pocket tackle box</h3>
               <span class="tag tag--soon">In the works</span>
             </div>
-            <p class="ff-card__note">An STL to print yourself</p>
-            <p class="ff-card__blurb">A shallow clinker-built dinghy for the tank floor. The notch in the
-              transom caps the water depth so it can&rsquo;t get too deep, and the open stern lets a
-              frog walk in and out instead of climbing. Plank texture is modeled into the hull, and
-              the inside is left smooth because grooves hold biofilm.</p>
+            <p class="ff-card__note">A free STL to print yourself</p>
+            <p class="ff-card__blurb">A four-compartment tackle box that fits a shirt pocket. The
+              hinge has no pin: you thread a length of 2 mm cord through it, and the other end
+              becomes the lanyard. A snap tab holds the lid shut, and there&rsquo;s a frog
+              on top.</p>
             <ul class="spec">
-              <li>171 &times; 121 &times; 58 mm</li>
-              <li>Holds about 250 ml</li>
+              <li>90 &times; 60 &times; 24 mm closed</li>
+              <li>Four compartments</li>
               <li>No supports needed</li>
-              <li>STL plus print notes</li>
+              <li>About 35 g of filament, roughly 2 hours</li>
             </ul>
             <div class="ff-card__row">
               <span></span>
-              <!-- When the STL is ready: add a price in <span class="ff-card__price">
-                   and swap this for a "Buy on Etsy" ff-btn like the printable cards. -->
+              <!-- When the STL is ready: put the files in public/downloads/ and swap this
+                   for a download link, e.g. <a class="ff-btn" href="/downloads/pocket-tackle-box.zip" download>Download STL</a> -->
               <a class="ff-btn ff-btn--ghost" href="#updates">Notify me</a>
             </div>
           </article>
@@ -800,15 +805,19 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
         <li>
           <article class="ff-card ff-card--soon">
             <div class="card__top">
-              <h3 class="ff-card__name">Printed rowboat, ready to use</h3>
+              <h3 class="ff-card__name">Disgorger</h3>
               <span class="tag tag--soon">In the works</span>
             </div>
-            <p class="ff-card__note">Printed here and shipped to you</p>
-            <p class="ff-card__blurb">The same dish, printed here in matte PETG and shipped to you. For
-              people who want the thing rather than the file.</p>
+            <p class="ff-card__note">A free STL to print yourself</p>
+            <p class="ff-card__blurb">A slotted stick that slides down the line and pops a swallowed
+              hook out without pliers, so the fish goes back quickly. It&rsquo;s standard kit for
+              English coarse anglers and rare at American ponds. Two ends for big and small hooks,
+              and a lanyard hole that matches the tackle box.</p>
             <ul class="spec">
-              <li>Waterproof PETG</li>
-              <li>Ships in the US</li>
+              <li>136 mm long</li>
+              <li>Hook sizes 6 to 22</li>
+              <li>No supports needed</li>
+              <li>Print in PETG or nylon</li>
             </ul>
             <div class="ff-card__row">
               <span></span>
@@ -821,14 +830,14 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
       <div class="split" style="margin-top:var(--space-12)">
         <div class="note">
           <h3 class="subhead">Before you print one</h3>
-          <p>Use PETG if the dish will hold standing water. Wood-fill PLA looks better but
-            needs sealing, and PLA softens in a warm tank. Print the hull at 0.12 mm layers
-            if you want the plank texture to show, and skip ironing, which flattens it out.</p>
+          <p>Use PETG for both. It shrugs off water, sun and being dropped on rocks. PLA is
+            fine for a first test of the box, but it snaps at the disgorger&rsquo;s small tip.
+            Print at 0.2 mm layers, with three walls for the box and four for the disgorger.</p>
         </div>
         <div class="note">
           <h3 class="subhead">What the license covers</h3>
-          <p>Once they&rsquo;re out, buying an STL lets you print as many as you like for
-            your own tanks and for friends. It doesn&rsquo;t cover printing them to sell. If
+          <p>Once they&rsquo;re out, the files are free. Print as many as you like for
+            yourself and for friends. That doesn&rsquo;t cover printing them to sell. If
             you run a print shop and want to, email us and we&rsquo;ll work something out.</p>
         </div>
       </div>
@@ -1283,5 +1292,6 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
   else load();
 })();
 </script>
+<script src="buy.js?v=3" defer></script>
 </body>
 </html>
