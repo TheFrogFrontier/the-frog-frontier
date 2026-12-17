@@ -10,7 +10,7 @@
    number after  id:  in the code Shopify gives you, and use it as data-buy. */
 (function () {
   var nodes = [].slice.call(document.querySelectorAll('[data-buy]'));
-  var SHOP = '005yjv-kk.myshopify.com';
+  var SHOP = 'thefrogfrontier.myshopify.com';
   var TOKEN = '8ff80f02058942a2a93155b50c380e13';   // public storefront token, safe to show
   var SDK = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
   var INK = '#00595F', TEAL = '#00838A', PAPER = '#F4EFE2', DEEP = '#EAE2CC', PINK = '#FF48B0', YELLOW = '#FFE800';
