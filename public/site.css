@@ -477,3 +477,9 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
 .lightbox__close{position:absolute;right:12px;top:10px;padding:9px 16px;border:2px solid var(--ink);border-radius:var(--radius-pill);background:var(--yellow);color:var(--ink);font:600 15px/1 var(--font-display);cursor:pointer;}
 .lightbox__cap{position:absolute;left:0;right:0;bottom:12px;margin:0;text-align:center;color:var(--paper);font:500 15px/1.3 var(--font-display);}
 @media (max-width:520px){.gal__thumbs{gap:6px;}.gal__nav{width:38px;height:38px;margin-top:-19px;}}
+
+/* A card you can click anywhere to open its page (the Etsy button still goes to Etsy) */
+.ff-card--link{position:relative;cursor:pointer;}
+.ff-card--link .ff-card__name a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;}
+.ff-card--link .ff-btn{position:relative;z-index:2;}
+.ff-card--link:hover .ff-card__name a{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;}
