@@ -84,7 +84,7 @@
             options: {
               product: {
                 buttonDestination: 'cart',
-                width: '146px',
+                width: '150px',
                 contents: { img: false, title: false, price: false, options: false },
                 text: { button: node.getAttribute('data-label') || 'Add to cart', outOfStock: 'Sold out', unavailable: 'Unavailable' },
                 googleFonts: ['Fredoka'],
@@ -93,7 +93,7 @@
                     '@media (min-width: 601px)': { 'max-width': 'none', 'margin-left': '0', 'margin-bottom': '0' } },
                   buttonWrapper: { 'margin-top': '0', 'padding': '0 6px 6px 0' },
                   button: { 'font-family': 'Fredoka, sans-serif', 'font-weight': '600', 'font-size': '16px', 'line-height': '1',
-                    'padding': '13px 23px', 'color': PAPER, 'background-color': INK, 'border': '2px solid ' + INK,
+                    'padding': '13px 6px', 'width': '100%', 'max-width': 'none', 'letter-spacing': '0', 'overflow': 'visible', 'text-overflow': 'clip', 'color': PAPER, 'background-color': INK, 'border': '2px solid ' + INK,
                     'border-radius': '999px', 'box-shadow': '5px 5px 0 ' + PINK, 'white-space': 'nowrap',
                     ':hover': { 'color': PAPER, 'background-color': TEAL },
                     ':focus': { 'color': PAPER, 'background-color': TEAL } }

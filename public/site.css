@@ -485,7 +485,7 @@ body{background-image:radial-gradient(circle,rgba(0,89,95,.16) 1px,transparent 1
 .ff-card--link:hover .ff-card__name a{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;}
 
 /* Shopify buy button: sits where the old Etsy button was; the Etsy link stays beside it */
-.buy{display:inline-block;vertical-align:middle;min-width:140px;min-height:50px;position:relative;z-index:2;}
+.buy{display:inline-block;vertical-align:middle;min-width:150px;min-height:50px;position:relative;z-index:2;}
 .buy.is-off{display:none;}
 .buy iframe{display:block;}
 .prod__buy{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4);}
