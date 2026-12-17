@@ -4,3 +4,5 @@
 /coloring-pages-f7k2q9    /  301
 /posts/*  /field-notes/:splat  301
 /posts    /field-notes/          301
+/frog-it-or-fix-it/*  /should-i-frog-it/  301
+/frog-it-or-fix-it    /should-i-frog-it/  301
